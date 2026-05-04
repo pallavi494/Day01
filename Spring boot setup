@@ -1,0 +1,29 @@
+It’s basically describing the initial setup of a Spring Boot project:
+
+
+Folder structure → Organize your project into standard directories (e.g., src/main/java, src/main/resources, etc.) so code, configs, and tests are cleanly separated.
+
+
+pom.xml → This is the Maven configuration file where you define dependencies (Spring Boot, database drivers, Redis, etc.) and build settings.
+
+
+application.yml → Configuration file where you store app settings. Using ${ENV_VAR} means values (like DB credentials) are pulled from environment variables instead of hardcoding them.
+
+
+DB, Redis, mail, JWT → You’re expected to configure:
+
+
+Database connection (e.g., MySQL/PostgreSQL)
+
+
+Redis (for caching or sessions)
+
+
+Mail server (for sending emails)
+
+
+JWT (for authentication and security)
+
+
+
+
